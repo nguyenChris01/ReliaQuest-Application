@@ -1,0 +1,16 @@
+meta {
+  name: getEmployeesByName
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{localUrl}}/api/v1/employee/search/Chris
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

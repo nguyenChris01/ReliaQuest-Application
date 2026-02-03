@@ -1,0 +1,30 @@
+meta {
+  name: deleteEmployeeById
+  type: http
+  seq: 9
+}
+
+delete {
+  url: {{localUrl}}/api/v1/employee/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: c1eba04a-825b-42c5-b5bc-73cca7187ce6
+}
+
+body:json {
+  {
+    "name": "Chris Test",
+    "salary": "12345",
+    "age": "20",
+    "title": "SWE",
+    "email": "chris.nguyen@reliaquest.com"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

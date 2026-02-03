@@ -1,0 +1,16 @@
+meta {
+  name: getHighestSalaryOfEmployees
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{localUrl}}/api/v1/employee/highestSalary
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
